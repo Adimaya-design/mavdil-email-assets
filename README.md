@@ -1,0 +1,1 @@
+# mavdil-email-assets
